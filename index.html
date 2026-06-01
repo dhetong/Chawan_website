@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Chawan Studio | Japanese Teapots and Tea Ware</title>
+    <meta
+      name="description"
+      content="A refined storefront for handmade Japanese teapots, kyusu, chawan, and tea accessories."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <a class="brand" href="#top" aria-label="Chawan Studio home">
+        <img src="assets/logo.svg" alt="Chawan Studio" />
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="#products">Teapots</a>
+        <a href="#collections">Collections</a>
+        <a href="#story">Our Story</a>
+        <a href="#care">Care</a>
+        <a class="nav-cta" href="#contact">Enquire</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <picture>
+          <img src="assets/hero-teapots.png" alt="Handmade Japanese teapots on a wooden tea table" />
+        </picture>
+        <div class="hero-content">
+          <p class="eyebrow">Handmade tea ware from Japan</p>
+          <h1 id="hero-title">Japanese teapots made for quiet daily rituals.</h1>
+          <p>
+            Curated kyusu, chawan, cups, and table pieces chosen for balance,
+            clay character, and the pleasure of brewing slowly.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#products">Shop teapots</a>
+            <a class="button secondary" href="#story">Meet the makers</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="quick-notes" aria-label="Store highlights">
+        <article>
+          <span>01</span>
+          <h2>Small Batch</h2>
+          <p>Limited kiln runs, seasonal glazes, and pieces selected one by one.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h2>Ready to Brew</h2>
+          <p>Each teapot lists capacity, clay type, filter style, and ideal tea pairings.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h2>Gift Friendly</h2>
+          <p>Custom notes, careful packing, and care cards for first-time owners.</p>
+        </article>
+      </section>
+
+      <section class="section-shell" id="products" aria-labelledby="products-title">
+        <div class="section-heading">
+          <p class="eyebrow">Featured teapots</p>
+          <h2 id="products-title">Current arrivals</h2>
+          <p>
+            Replace these sample products with your real catalog in
+            <code>scripts/products.js</code>.
+          </p>
+        </div>
+
+        <div class="toolbar" aria-label="Product filters">
+          <button class="filter active" type="button" data-filter="all">All</button>
+          <button class="filter" type="button" data-filter="Kyusu">Kyusu</button>
+          <button class="filter" type="button" data-filter="Shiboridashi">Shiboridashi</button>
+          <button class="filter" type="button" data-filter="Set">Tea sets</button>
+        </div>
+
+        <div class="product-grid" id="product-grid"></div>
+      </section>
+
+      <section class="collections" id="collections" aria-labelledby="collections-title">
+        <div>
+          <p class="eyebrow">Ways to collect</p>
+          <h2 id="collections-title">Build a tea table with pieces that belong together.</h2>
+        </div>
+        <div class="collection-grid">
+          <article>
+            <h3>Everyday Sencha</h3>
+            <p>Side-handle kyusu, 180-260 ml capacity, fine mesh filters, and light cups.</p>
+          </article>
+          <article>
+            <h3>Quiet Ceremonial</h3>
+            <p>Chawan bowls, bamboo tools, textured trays, and understated storage cloths.</p>
+          </article>
+          <article>
+            <h3>Gift Sets</h3>
+            <p>Matched pot-and-cup pairings with packaging, care notes, and optional tea.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="story" id="story" aria-labelledby="story-title">
+        <div class="story-copy">
+          <p class="eyebrow">Inspired by tea shops in Japan and Hong Kong</p>
+          <h2 id="story-title">A calm, crafted storefront for teaware with provenance.</h2>
+          <p>
+            This template is designed for a boutique tea business: editorial enough to
+            feel premium, practical enough to manage without a developer every time a
+            teapot sells out.
+          </p>
+          <p>
+            Add maker names, region notes, clay descriptions, and workshop dates to
+            turn the catalog into a living archive of your collection.
+          </p>
+        </div>
+        <div class="story-panel">
+          <dl>
+            <div>
+              <dt>Materials</dt>
+              <dd>Tokoname clay, banko clay, stoneware, porcelain</dd>
+            </div>
+            <div>
+              <dt>Services</dt>
+              <dd>Product enquiries, private viewing, workshop booking</dd>
+            </div>
+            <div>
+              <dt>Languages</dt>
+              <dd>English first, ready for Chinese or Japanese copy</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="care" id="care" aria-labelledby="care-title">
+        <div class="section-heading">
+          <p class="eyebrow">Care guide</p>
+          <h2 id="care-title">Simple care makes a teapot age beautifully.</h2>
+        </div>
+        <div class="care-steps">
+          <article>
+            <span>Rinse</span>
+            <p>Use warm water only after brewing. Avoid soap inside unglazed clay pots.</p>
+          </article>
+          <article>
+            <span>Dry</span>
+            <p>Leave the lid off until fully dry, then store in a breathable place.</p>
+          </article>
+          <article>
+            <span>Pair</span>
+            <p>Keep one unglazed teapot for similar teas so the clay seasons cleanly.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <div>
+          <p class="eyebrow">Enquiries</p>
+          <h2 id="contact-title">Ask about availability, shipping, or private viewings.</h2>
+        </div>
+        <form class="contact-form" action="mailto:hello@example.com" method="post" enctype="text/plain">
+          <label>
+            Name
+            <input name="name" type="text" autocomplete="name" required />
+          </label>
+          <label>
+            Email
+            <input name="email" type="email" autocomplete="email" required />
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="4" required></textarea>
+          </label>
+          <button class="button primary" type="submit">Send enquiry</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Chawan Studio</p>
+      <div>
+        <a href="#products">Products</a>
+        <a href="#care">Care</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </footer>
+
+    <dialog class="product-dialog" id="product-dialog">
+      <button class="dialog-close" type="button" aria-label="Close product details">x</button>
+      <div class="dialog-body" id="dialog-body"></div>
+    </dialog>
+
+    <script src="scripts/products.js"></script>
+    <script src="scripts/main.js"></script>
+  </body>
+</html>
